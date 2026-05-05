@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sampson Natural Deodorant Spray — Retail Pitch</title>
-<meta name="description" content="Sampson Natural Deodorant Spray. Made in Montréal since 2010 by an Environmental Engineer. Baking-soda-free. Same formula for 14 years.">
+<meta name="description" content="Sampson Natural Deodorant Spray. 6 scents. Baking-soda-free. No aluminum. Made in Montréal. 224 reviews · 4.8★. Retail-ready.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +30,7 @@
   --serif:  'DM Serif Display', Georgia, serif;
   --sans:   'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
-  --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
@@ -42,13 +42,13 @@ body {
   line-height: 1.6;
 }
 img { display: block; max-width: 100%; }
-a { color: inherit; text-decoration: none; }
+a  { color: inherit; text-decoration: none; }
 
 /* ============ SCROLL REVEAL ============ */
 .reveal {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.75s var(--ease-out), transform 0.75s var(--ease-out);
+  transform: translateY(22px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
 }
 .reveal.visible { opacity: 1; transform: none; }
 .reveal-delay-1 { transition-delay: 0.1s; }
@@ -64,7 +64,6 @@ a { color: inherit; text-decoration: none; }
   padding: 0 clamp(24px, 5vw, 64px);
   position: relative;
 }
-
 .section {
   padding: clamp(80px, 10vh, 130px) 0;
   position: relative;
@@ -74,7 +73,7 @@ a { color: inherit; text-decoration: none; }
 .section--white { background: var(--white); color: var(--ink); }
 .section--cream { background: var(--cream); color: var(--ink); }
 
-/* grain overlay on teal */
+/* grain on teal */
 .section--teal::before {
   content: '';
   position: absolute; inset: 0;
@@ -104,7 +103,7 @@ a { color: inherit; text-decoration: none; }
   background: currentColor;
   flex-shrink: 0;
 }
-.section--teal .eyebrow { color: rgba(255,255,255,0.55); }
+.section--teal .eyebrow { color: rgba(255,255,255,0.5); }
 
 /* ============ NAVBAR ============ */
 .nav {
@@ -124,11 +123,7 @@ a { color: inherit; text-decoration: none; }
   justify-content: space-between;
   gap: 24px;
 }
-.nav__brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
+.nav__brand { display: flex; align-items: center; gap: 12px; }
 .nav__logo-wrap {
   width: 34px; height: 34px;
   border-radius: 50%;
@@ -171,17 +166,17 @@ a { color: inherit; text-decoration: none; }
 .nav__cta:hover { background: var(--cream); transform: translateY(-1px); }
 @media (max-width: 640px) { .nav__pill { display: none; } }
 
-/* ============ SECTION 1 — HERO ============ */
+/* ============ HERO ============ */
 .hero__grid {
   display: grid;
-  grid-template-columns: 1fr 380px;
-  gap: 60px;
+  grid-template-columns: 1fr 400px;
+  gap: 64px;
   align-items: center;
-  min-height: 86vh;
+  min-height: 88vh;
   padding-top: 80px;
 }
-@media (max-width: 900px) {
-  .hero__grid { grid-template-columns: 1fr; min-height: auto; padding-top: 100px; gap: 48px; }
+@media (max-width: 960px) {
+  .hero__grid { grid-template-columns: 1fr; min-height: auto; padding-top: 100px; gap: 52px; }
 }
 
 .hero__eyebrow {
@@ -192,19 +187,19 @@ a { color: inherit; text-decoration: none; }
   font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.55);
+  color: rgba(255,255,255,0.5);
   margin-bottom: 28px;
 }
 .hero__eyebrow::before {
   content: '';
   width: 24px; height: 2px;
-  background: rgba(255,255,255,0.55);
+  background: rgba(255,255,255,0.5);
   flex-shrink: 0;
 }
 
 .hero__headline {
   font-family: var(--serif);
-  font-size: clamp(40px, 5.5vw, 76px);
+  font-size: clamp(40px, 5.2vw, 74px);
   line-height: 1.04;
   letter-spacing: -0.01em;
   color: var(--white);
@@ -213,13 +208,13 @@ a { color: inherit; text-decoration: none; }
 }
 .hero__headline em {
   font-style: italic;
-  color: rgba(255,255,255,0.55);
+  color: rgba(255,255,255,0.5);
 }
 
 .hero__sub {
   font-size: clamp(16px, 1.4vw, 18px);
-  line-height: 1.7;
-  color: rgba(255,255,255,0.75);
+  line-height: 1.75;
+  color: rgba(255,255,255,0.72);
   max-width: 52ch;
   margin-bottom: 40px;
 }
@@ -235,7 +230,7 @@ a { color: inherit; text-decoration: none; }
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.7);
+  color: rgba(255,255,255,0.68);
   border: 1px solid rgba(255,255,255,0.2);
   padding: 6px 12px;
   border-radius: 3px;
@@ -264,144 +259,87 @@ a { color: inherit; text-decoration: none; }
 .hero__visual {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 24px;
+  gap: 16px;
 }
-@media (max-width: 900px) { .hero__visual { display: none; } }
+@media (max-width: 960px) { .hero__visual { display: none; } }
 
-.hero__visual-card {
+.hero__product-card {
   background: rgba(255,255,255,0.07);
-  border: 1px solid rgba(255,255,255,0.12);
-  border-radius: 12px;
-  padding: 36px 32px;
-  width: 100%;
+  border: 1px solid rgba(255,255,255,0.13);
+  border-radius: 14px;
+  padding: 40px 32px 32px;
   text-align: center;
 }
-
-/* Product photo slot */
-.hero__product-photo {
-  width: 180px;
+.hero__product-img {
+  width: 220px;
   height: auto;
-  margin: 0 auto 20px;
-  border-radius: 8px;
+  margin: 0 auto 24px;
+  drop-shadow: 0 12px 40px rgba(0,0,0,0.3);
+  filter: drop-shadow(0 12px 40px rgba(0,0,0,0.28));
 }
-
-/* CSS bottle placeholder (hidden when photo loads) */
-.bottle-wrap {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 20px;
-}
-
-.bottle {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.bottle__head {
-  width: 38px; height: 28px;
-  background: rgba(255,255,255,0.18);
-  border-radius: 6px 6px 0 0;
-  position: relative;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  padding-bottom: 4px;
-}
-.bottle__nozzle {
-  width: 14px; height: 10px;
-  background: rgba(255,255,255,0.35);
-  border-radius: 3px 3px 0 0;
-}
-.bottle__spray-dots {
-  position: absolute;
-  right: -18px;
-  top: 6px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-.bottle__spray-dot {
-  width: 4px; height: 4px;
-  border-radius: 50%;
-  background: rgba(255,255,255,0.3);
-  animation: spray 2s ease-in-out infinite;
-}
-.bottle__spray-dot:nth-child(2) { animation-delay: 0.15s; width: 3px; height: 3px; }
-.bottle__spray-dot:nth-child(3) { animation-delay: 0.3s; width: 3px; height: 3px; }
-@keyframes spray {
-  0%, 100% { opacity: 0.2; transform: translateX(0); }
-  50% { opacity: 0.7; transform: translateX(4px); }
-}
-.bottle__neck {
-  width: 28px; height: 14px;
-  background: rgba(255,255,255,0.22);
-}
-.bottle__body {
-  width: 80px; height: 160px;
-  background: linear-gradient(160deg, rgba(255,255,255,0.18) 0%, rgba(255,255,255,0.08) 100%);
-  border: 1px solid rgba(255,255,255,0.2);
-  border-radius: 8px 8px 12px 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.bottle__label {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-  padding: 0 8px;
-  text-align: center;
-}
-.bottle__label-brand {
+.hero__product-name {
   font-family: var(--serif);
-  font-size: 13px;
-  color: rgba(255,255,255,0.9);
-  font-style: italic;
-}
-.bottle__label-name {
-  font-size: 8px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.55);
-  line-height: 1.4;
-}
-
-.hero__visual-name {
-  font-family: var(--serif);
-  font-size: 22px;
+  font-size: 20px;
   color: var(--white);
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
-.hero__visual-sub {
+.hero__product-sub {
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.45);
-  margin-bottom: 20px;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 24px;
 }
-.hero__visual-stats {
+.hero__proof-bar {
   display: flex;
   justify-content: center;
   gap: 28px;
   padding-top: 20px;
   border-top: 1px solid rgba(255,255,255,0.1);
 }
-.hero__stat-num {
+.hero__proof-item { text-align: center; }
+.hero__proof-num {
+  display: block;
   font-family: var(--serif);
-  font-size: 26px;
+  font-size: 28px;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.hero__proof-label {
+  font-size: 10px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.42);
+  letter-spacing: 0.06em;
+}
+
+.hero__badge-row {
+  display: flex;
+  gap: 12px;
+}
+.hero__badge {
+  flex: 1;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  padding: 14px 12px;
+  text-align: center;
+}
+.hero__badge-num {
+  font-family: var(--serif);
+  font-size: 22px;
   color: var(--white);
   display: block;
   line-height: 1;
   margin-bottom: 4px;
 }
-.hero__stat-label {
-  font-size: 11px;
-  color: rgba(255,255,255,0.45);
-  font-weight: 500;
+.hero__badge-label {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.38);
 }
 
 /* ============ FREE-FROM STRIP ============ */
@@ -423,105 +361,14 @@ a { color: inherit; text-decoration: none; }
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.5);
+  color: rgba(255,255,255,0.48);
   padding: 6px 20px;
   border-right: 1px solid rgba(255,255,255,0.1);
 }
 .strip__item:last-child { border-right: none; }
-.strip__item--highlight { color: rgba(255,255,255,0.85); }
+.strip__item--highlight { color: rgba(255,255,255,0.88); }
 @media (max-width: 600px) {
   .strip__item { border-right: none; padding: 4px 12px; }
-}
-
-/* ============ SECTION 2 — FOUNDER ============ */
-.founder__grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: center;
-}
-@media (max-width: 860px) {
-  .founder__grid { grid-template-columns: 1fr; gap: 48px; }
-}
-
-.founder__copy {}
-
-.founder__headline {
-  font-family: var(--serif);
-  font-size: clamp(34px, 4vw, 56px);
-  line-height: 1.1;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-  margin-bottom: 24px;
-}
-.founder__headline em {
-  font-style: italic;
-  color: var(--teal);
-}
-
-.founder__body {
-  font-size: clamp(15px, 1.3vw, 17px);
-  line-height: 1.75;
-  color: var(--ink-soft);
-}
-.founder__body p + p { margin-top: 18px; }
-
-.founder__visual {
-  position: relative;
-}
-
-.founder__card {
-  background: var(--teal);
-  border-radius: 12px;
-  padding: 44px 40px;
-  color: var(--white);
-  position: relative;
-  overflow: hidden;
-}
-.founder__card::before {
-  content: '';
-  position: absolute; inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  opacity: 0.5;
-  mix-blend-mode: screen;
-  pointer-events: none;
-}
-.founder__card > * { position: relative; }
-
-.founder__monogram {
-  width: 72px; height: 72px;
-  border-radius: 50%;
-  background: rgba(255,255,255,0.1);
-  border: 1.5px solid rgba(255,255,255,0.2);
-  display: grid;
-  place-items: center;
-  font-family: var(--serif);
-  font-size: 30px;
-  color: rgba(255,255,255,0.8);
-  font-style: italic;
-  margin-bottom: 24px;
-}
-.founder__name {
-  font-family: var(--serif);
-  font-size: 24px;
-  color: var(--white);
-  margin-bottom: 4px;
-}
-.founder__title-line {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.5);
-  margin-bottom: 28px;
-}
-.founder__quote {
-  font-size: 16px;
-  line-height: 1.7;
-  color: rgba(255,255,255,0.8);
-  font-style: italic;
-  border-left: 2px solid rgba(255,255,255,0.2);
-  padding-left: 20px;
 }
 
 /* ============ DIVIDER ============ */
@@ -530,145 +377,344 @@ a { color: inherit; text-decoration: none; }
   background: linear-gradient(90deg, var(--teal-dark), var(--teal), var(--teal-dark));
 }
 
-/* ============ SECTION 3 — FORMULA ============ */
-.formula__header {
-  max-width: 640px;
-  margin-bottom: 60px;
+/* ============ SCENT LINEUP ============ */
+.lineup__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 56px;
 }
-.formula__title {
+@media (max-width: 700px) {
+  .lineup__header { flex-direction: column; align-items: flex-start; gap: 16px; }
+}
+.lineup__title {
   font-family: var(--serif);
-  font-size: clamp(34px, 4vw, 56px);
+  font-size: clamp(34px, 4vw, 54px);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.lineup__title em { font-style: italic; color: var(--teal); }
+.lineup__count {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+  padding-bottom: 6px;
+}
+
+.scent-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+@media (max-width: 860px) { .scent-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 500px) { .scent-grid { grid-template-columns: 1fr; } }
+
+.scent-card {
+  border-radius: 10px;
+  padding: 28px 24px 24px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+}
+.scent-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px rgba(40,78,77,0.1);
+}
+
+.scent-dot {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+.scent-name {
+  font-family: var(--serif);
+  font-size: 22px;
+  color: var(--ink);
+  margin-bottom: 6px;
+  line-height: 1.15;
+}
+.scent-desc {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+  font-weight: 400;
+}
+.scent-tag {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(40,78,77,0.5);
+  border: 1px solid rgba(40,78,77,0.18);
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* ============ WHY IT SELLS ============ */
+.why__header { max-width: 620px; margin-bottom: 56px; }
+.why__title {
+  font-family: var(--serif);
+  font-size: clamp(34px, 4vw, 54px);
   line-height: 1.1;
   color: var(--white);
   margin-bottom: 16px;
 }
-.formula__title em { font-style: italic; color: rgba(255,255,255,0.5); }
-.formula__intro {
-  font-size: clamp(16px, 1.4vw, 18px);
-  line-height: 1.7;
-  color: rgba(255,255,255,0.7);
+.why__title em { font-style: italic; color: rgba(255,255,255,0.5); }
+.why__intro {
+  font-size: clamp(15px, 1.3vw, 17px);
+  line-height: 1.75;
+  color: rgba(255,255,255,0.68);
 }
 
-.formula__grid {
+.why__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 2px;
   margin-bottom: 56px;
 }
-@media (max-width: 640px) {
-  .formula__grid { grid-template-columns: 1fr; }
-}
+@media (max-width: 640px) { .why__grid { grid-template-columns: 1fr; } }
 
-.formula__item {
+.why__item {
   padding: 36px 32px;
   background: rgba(255,255,255,0.05);
   border: 1px solid rgba(255,255,255,0.07);
   transition: background 0.3s;
 }
-.formula__item:hover { background: rgba(255,255,255,0.08); }
-.formula__item-label {
+.why__item:hover { background: rgba(255,255,255,0.09); }
+.why__item-label {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.35);
+  color: rgba(255,255,255,0.32);
   margin-bottom: 10px;
 }
-.formula__item-title {
+.why__item-title {
   font-family: var(--serif);
-  font-size: clamp(20px, 1.8vw, 24px);
+  font-size: clamp(19px, 1.7vw, 23px);
   color: var(--white);
   margin-bottom: 12px;
   line-height: 1.2;
 }
-.formula__item-body {
+.why__item-body {
   font-size: 15px;
   line-height: 1.65;
-  color: rgba(255,255,255,0.65);
+  color: rgba(255,255,255,0.62);
 }
 
-/* ============ SECTION 4 — 14 YEARS ============ */
-.years__grid {
+/* ============ POP-UP DISPLAY ============ */
+.display__grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: center;
+  gap: 64px;
+  align-items: start;
 }
-@media (max-width: 800px) {
-  .years__grid { grid-template-columns: 1fr; gap: 48px; }
+@media (max-width: 860px) {
+  .display__grid { grid-template-columns: 1fr; gap: 48px; }
 }
 
-.years__copy .section-title {
+.display__copy { }
+.display__title {
   font-family: var(--serif);
-  font-size: clamp(34px, 4vw, 56px);
+  font-size: clamp(32px, 3.8vw, 52px);
   line-height: 1.1;
   color: var(--ink);
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
-.years__copy .section-title em {
-  font-style: italic;
-  color: var(--teal);
-}
-.years__body {
+.display__title em { font-style: italic; color: var(--teal); }
+.display__body {
   font-size: clamp(15px, 1.3vw, 17px);
   line-height: 1.75;
   color: var(--ink-soft);
+  margin-bottom: 36px;
 }
-.years__body p + p { margin-top: 18px; }
+.display__body p + p { margin-top: 16px; }
 
-.years__stats {
+.display__specs {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 2px;
-}
-.years__stat {
-  background: var(--cream-dark);
-  padding: 36px 28px;
   border: 1px solid var(--border);
-  transition: background 0.3s;
+  border-radius: 6px;
+  overflow: hidden;
 }
-.years__stat:hover { background: var(--teal-light); }
-.years__stat-num {
+.display__spec {
+  padding: 20px 20px;
+  background: var(--cream);
+  border: 1px solid var(--border);
+}
+.display__spec-num {
   font-family: var(--serif);
-  font-size: clamp(44px, 5vw, 64px);
-  line-height: 1;
+  font-size: 32px;
   color: var(--teal);
+  line-height: 1;
   display: block;
-  margin-bottom: 8px;
+  margin-bottom: 4px;
 }
-.years__stat-label {
-  font-size: 13px;
+.display__spec-label {
+  font-size: 12px;
   font-weight: 500;
   color: var(--muted);
-  line-height: 1.45;
 }
-.years__stat-sub {
-  display: block;
-  margin-top: 6px;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.2em;
+
+.display__photos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.display__photo-main {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  border: 2px dashed rgba(40,78,77,0.18);
+  background: var(--cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--muted);
+  overflow: hidden;
+}
+.display__photo-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.display__photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.display__placeholder-icon {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: rgba(40,78,77,0.08);
+  display: grid;
+  place-items: center;
+}
+.display__placeholder-icon svg { opacity: 0.4; }
+.display__placeholder-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: rgba(40,78,77,0.4);
 }
+.display__placeholder-sub {
+  font-size: 11px;
+  color: rgba(40,78,77,0.3);
+}
 
-/* ============ SECTION 5 — CTA ============ */
+.display__photo-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.display__photo-secondary {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  border: 2px dashed rgba(40,78,77,0.15);
+  background: var(--cream);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.display__photo-secondary img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.display__photo-secondary .display__placeholder-label {
+  font-size: 10px;
+}
+
+/* ============ SOCIAL PROOF BAR ============ */
+.proof {
+  background: var(--teal);
+  padding: 60px 0;
+  position: relative;
+  overflow: hidden;
+}
+.proof::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.6;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.proof > * { position: relative; }
+
+.proof__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(32px, 6vw, 80px);
+  flex-wrap: wrap;
+}
+.proof__stat {
+  text-align: center;
+}
+.proof__num {
+  font-family: var(--serif);
+  font-size: clamp(48px, 6vw, 72px);
+  color: var(--white);
+  line-height: 1;
+  display: block;
+  margin-bottom: 8px;
+}
+.proof__label {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.48);
+  text-transform: uppercase;
+}
+.proof__divider {
+  width: 1px;
+  height: 64px;
+  background: rgba(255,255,255,0.12);
+  flex-shrink: 0;
+}
+@media (max-width: 600px) { .proof__divider { display: none; } }
+
+/* stars */
+.proof__stars {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+.proof__star {
+  color: #E8C96A;
+  font-size: 22px;
+  line-height: 1;
+}
+
+/* ============ CTA SECTION ============ */
 .cta-section {
   text-align: center;
-  max-width: 600px;
+  max-width: 580px;
   margin: 0 auto;
 }
 .cta-section__title {
   font-family: var(--serif);
-  font-size: clamp(40px, 5vw, 68px);
+  font-size: clamp(38px, 5vw, 64px);
   line-height: 1.05;
   color: var(--ink);
   margin-bottom: 20px;
 }
-.cta-section__title em {
-  font-style: italic;
-  color: var(--teal);
-}
+.cta-section__title em { font-style: italic; color: var(--teal); }
 .cta-section__body {
   font-size: clamp(16px, 1.4vw, 18px);
   line-height: 1.7;
@@ -691,10 +737,7 @@ a { color: inherit; text-decoration: none; }
   box-shadow: 0 4px 24px rgba(40,78,77,0.22);
   margin-bottom: 20px;
 }
-.cta-teal:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 36px rgba(40,78,77,0.3);
-}
+.cta-teal:hover { transform: translateY(-2px); box-shadow: 0 8px 36px rgba(40,78,77,0.3); }
 .cta-teal svg { transition: transform 0.3s var(--ease-out); }
 .cta-teal:hover svg { transform: translateX(5px); }
 .cta-sub {
@@ -752,25 +795,25 @@ a { color: inherit; text-decoration: none; }
   </div>
 </nav>
 
-<!-- ============ SECTION 1 — HERO ============ -->
-<section class="hero section section--teal">
+<!-- ============ HERO ============ -->
+<section class="section section--teal" style="padding-bottom: clamp(60px, 8vh, 100px);">
   <div class="wrap">
     <div class="hero__grid">
 
       <div class="hero__copy">
         <div class="hero__eyebrow reveal">Montréal · Since 2010</div>
         <h1 class="hero__headline reveal reveal-delay-1">
-          Built by an engineer who didn't like <em>what she found on the label.</em>
+          Six scents. One clean formula. <em>Nothing to hide.</em>
         </h1>
         <p class="hero__sub reveal reveal-delay-2">
-          Diana Trasente spent her career identifying industrial chemicals in contaminated environments. When she read her deodorant's ingredient list, she recognized them. So she made something different — for herself, and her family. That was 2010. The formula hasn't changed since.
+          Sampson Natural Deodorant Spray is baking-soda-free, aluminum-free, and made in Montréal with the same unchanged formula since 2010. Six distinct fragrance profiles — plus a scent-free option — retail-ready and shelf-proven.
         </p>
         <div class="hero__tags reveal reveal-delay-3">
           <span class="hero__tag">Baking-Soda-Free</span>
           <span class="hero__tag">No Aluminum</span>
           <span class="hero__tag">Made in Montréal</span>
-          <span class="hero__tag">14 Years</span>
-          <span class="hero__tag">Engineer-Formulated</span>
+          <span class="hero__tag">6 Scents</span>
+          <span class="hero__tag">14-Year Formula</span>
         </div>
         <a href="mailto:info@sampsonecoshop.com?subject=Retail%20Inquiry%20—%20Sampson%20Natural%20Deodorant%20Spray" class="cta-primary reveal reveal-delay-4">
           Request a Sample Kit
@@ -781,43 +824,42 @@ a { color: inherit; text-decoration: none; }
       </div>
 
       <div class="hero__visual reveal reveal-delay-2">
-        <div class="hero__visual-card">
-          <!-- swap in real photo when available -->
-          <!-- <img src="assets/deodorant-product.png" alt="Sampson Natural Deodorant Spray" class="hero__product-photo"> -->
-          <div class="bottle-wrap">
-            <div class="bottle">
-              <div class="bottle__head">
-                <div class="bottle__nozzle"></div>
-                <div class="bottle__spray-dots">
-                  <div class="bottle__spray-dot"></div>
-                  <div class="bottle__spray-dot"></div>
-                  <div class="bottle__spray-dot"></div>
-                </div>
-              </div>
-              <div class="bottle__neck"></div>
-              <div class="bottle__body">
-                <div class="bottle__label">
-                  <span class="bottle__label-brand">Sampson</span>
-                  <span class="bottle__label-name">Natural Deodorant Spray</span>
-                </div>
-              </div>
+        <div class="hero__product-card">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0571/5319/2067/files/sampson-natural-deodorant-spray-3252611.png"
+            alt="Sampson Natural Deodorant Spray"
+            class="hero__product-img"
+            onerror="this.style.display='none'"
+          >
+          <div class="hero__product-name">Sampson</div>
+          <div class="hero__product-sub">Natural Deodorant Spray · 6 Scents</div>
+          <div class="hero__proof-bar">
+            <div class="hero__proof-item">
+              <span class="hero__proof-num">4.8★</span>
+              <span class="hero__proof-label">Avg. rating</span>
+            </div>
+            <div class="hero__proof-item">
+              <span class="hero__proof-num">224</span>
+              <span class="hero__proof-label">Reviews</span>
+            </div>
+            <div class="hero__proof-item">
+              <span class="hero__proof-num">14</span>
+              <span class="hero__proof-label">Years same formula</span>
             </div>
           </div>
-          <div class="hero__visual-name">Sampson</div>
-          <div class="hero__visual-sub">Natural Deodorant Spray</div>
-          <div class="hero__visual-stats">
-            <div>
-              <span class="hero__stat-num">14</span>
-              <span class="hero__stat-label">Years same<br>formula</span>
-            </div>
-            <div>
-              <span class="hero__stat-num">4.9</span>
-              <span class="hero__stat-label">Stars · 1,247<br>reviews</span>
-            </div>
-            <div>
-              <span class="hero__stat-num">0</span>
-              <span class="hero__stat-label">Reformu-<br>lations</span>
-            </div>
+        </div>
+        <div class="hero__badge-row">
+          <div class="hero__badge">
+            <span class="hero__badge-num">0</span>
+            <span class="hero__badge-label">Reformulations</span>
+          </div>
+          <div class="hero__badge">
+            <span class="hero__badge-num">6</span>
+            <span class="hero__badge-label">Fragrance SKUs</span>
+          </div>
+          <div class="hero__badge">
+            <span class="hero__badge-num">$13.95</span>
+            <span class="hero__badge-label">Retail CAD</span>
           </div>
         </div>
       </div>
@@ -840,28 +882,66 @@ a { color: inherit; text-decoration: none; }
   </div>
 </div>
 
-<!-- ============ SECTION 2 — THE FOUNDER ============ -->
-<section class="section section--cream" id="founder">
+<!-- ============ SCENT LINEUP ============ -->
+<section class="section section--cream" id="lineup">
   <div class="wrap">
-    <div class="founder__grid">
 
-      <div class="founder__copy reveal">
-        <div class="eyebrow">The Founder</div>
-        <h2 class="founder__headline">She built it because <em>nothing else passed the test.</em></h2>
-        <div class="founder__body">
-          <p>Diana Trasente is an Environmental Engineer. That means she spent her career doing one thing: understanding exactly what chemicals do when they meet living systems. She wasn't a beauty entrepreneur looking for a market gap. She was a scientist who looked at her antiperspirant and recognized ingredients she'd spent years cleaning up from contaminated soil.</p>
-          <p>She started making her own in her Montréal kitchen — testing every batch herself, then on her family. She reformulated until nothing felt like a compromise. The version that passed her standard became Sampson Natural Deodorant Spray. That was 2010.</p>
-          <p>She still uses it. Her children still use it. The formula is unchanged.</p>
-        </div>
+    <div class="lineup__header reveal">
+      <div>
+        <div class="eyebrow">The Lineup</div>
+        <h2 class="lineup__title">Six signatures. <em>One formula.</em></h2>
+      </div>
+      <span class="lineup__count">6 fragrance SKUs · 1 shared formula</span>
+    </div>
+
+    <div class="scent-grid">
+
+      <!-- Lavender -->
+      <div class="scent-card reveal reveal-delay-1">
+        <div class="scent-dot" style="background: linear-gradient(135deg, #9B8BC4, #C4B3E8);"></div>
+        <div class="scent-name">Lavender</div>
+        <div class="scent-desc">Calming, fresh, and familiar. The gateway scent — universally loved, consistently the highest-volume seller.</div>
+        <span class="scent-tag">Bestseller</span>
       </div>
 
-      <div class="founder__visual reveal reveal-delay-2">
-        <div class="founder__card">
-          <div class="founder__monogram">D</div>
-          <div class="founder__name">Diana Trasente, M.Eng.</div>
-          <div class="founder__title-line">CEO · Environmental Engineer · Co-Founder</div>
-          <p class="founder__quote">"After 25 years identifying the same industrial-grade chemicals in household products that I'd spent my career cleaning up from contaminated soil — I built something I could actually put on my family."</p>
-        </div>
+      <!-- Coco Mist -->
+      <div class="scent-card reveal reveal-delay-2">
+        <div class="scent-dot" style="background: linear-gradient(135deg, #C8A882, #E2CFB4);"></div>
+        <div class="scent-name">Coco Mist</div>
+        <div class="scent-desc">Light, tropical, and clean. A soft coconut warmth that works morning to evening without overpowering.</div>
+        <span class="scent-tag">Year-round</span>
+      </div>
+
+      <!-- Baja Cactus -->
+      <div class="scent-card reveal reveal-delay-3">
+        <div class="scent-dot" style="background: linear-gradient(135deg, #7A9E7E, #A8C8AC);"></div>
+        <div class="scent-name">Baja Cactus</div>
+        <div class="scent-desc">Earthy, desert-fresh, and grounding. A natural profile that appeals to outdoors-minded and wellness-focused customers.</div>
+        <span class="scent-tag">Unisex</span>
+      </div>
+
+      <!-- Honey Blue -->
+      <div class="scent-card reveal reveal-delay-1">
+        <div class="scent-dot" style="background: linear-gradient(135deg, #D4A017, #4A90D9);"></div>
+        <div class="scent-name">Honey Blue</div>
+        <div class="scent-desc">Warm amber and delicate blue florals. Unexpected and memorable — draws repeat buyers who want something distinctive.</div>
+        <span class="scent-tag">Signature</span>
+      </div>
+
+      <!-- Santal -->
+      <div class="scent-card reveal reveal-delay-2">
+        <div class="scent-dot" style="background: linear-gradient(135deg, #A0714F, #C49A78);"></div>
+        <div class="scent-name">Santal</div>
+        <div class="scent-desc">Rich, woody, and warm. Sandalwood-forward with depth. Consistently top-rated by customers seeking a premium natural feel.</div>
+        <span class="scent-tag">Premium feel</span>
+      </div>
+
+      <!-- Scent Free -->
+      <div class="scent-card reveal reveal-delay-3">
+        <div class="scent-dot" style="background: linear-gradient(135deg, #B4B9B2, #D8DDD6);"></div>
+        <div class="scent-name">Scent Free</div>
+        <div class="scent-desc">Zero fragrance. Full protection. The choice for sensitive skin, scent-sensitive environments, and customers who want nothing added.</div>
+        <span class="scent-tag">Sensitive skin</span>
       </div>
 
     </div>
@@ -870,36 +950,36 @@ a { color: inherit; text-decoration: none; }
 
 <div class="leaf-divider"></div>
 
-<!-- ============ SECTION 3 — THE FORMULA ============ -->
+<!-- ============ WHY IT SELLS ============ -->
 <section class="section section--teal" id="formula">
   <div class="wrap">
 
-    <div class="formula__header reveal">
-      <div class="eyebrow">The Formula</div>
-      <h2 class="formula__title">Formulated like an engineer. <em>Not like a marketer.</em></h2>
-      <p class="formula__intro">Every ingredient decision in Sampson was made the same way Diana makes every professional decision: based on what the chemistry actually does, not what the label needs to say.</p>
+    <div class="why__header reveal">
+      <div class="eyebrow">Why It Sells</div>
+      <h2 class="why__title">The formula your customers <em>have been looking for.</em></h2>
+      <p class="why__intro">Most natural deodorant switches fail at the shelf. Sampson's formula resolves the four reasons customers return products — before they even try it.</p>
     </div>
 
-    <div class="formula__grid">
-      <div class="formula__item reveal reveal-delay-1">
-        <div class="formula__item-label">Decision 01</div>
-        <h3 class="formula__item-title">No baking soda — ever.</h3>
-        <p class="formula__item-body">Baking soda (pH 9) disrupts the skin's natural acid mantle (pH 4.5–6.5). It's behind most natural deodorant rashes and reactions. Sampson was built without it from day one — not as a marketing call, but as a chemistry call.</p>
+    <div class="why__grid">
+      <div class="why__item reveal reveal-delay-1">
+        <div class="why__item-label">Point 01</div>
+        <h3 class="why__item-title">No baking soda — ever.</h3>
+        <p class="why__item-body">Baking soda (pH 9) disrupts the skin's acid mantle (pH 4.5–6.5) and is the #1 cause of natural deodorant rashes. Sampson has never used it. Customers who've been burned by other naturals buy this and don't go back.</p>
       </div>
-      <div class="formula__item reveal reveal-delay-2">
-        <div class="formula__item-label">Decision 02</div>
-        <h3 class="formula__item-title">No aluminum. No blockage.</h3>
-        <p class="formula__item-body">Conventional antiperspirants work by physically plugging the sweat duct with an aluminum compound. Sampson works with the body's natural processes, not against them — letting the skin function as it's designed to.</p>
+      <div class="why__item reveal reveal-delay-2">
+        <div class="why__item-label">Point 02</div>
+        <h3 class="why__item-title">No aluminum. No blockage.</h3>
+        <p class="why__item-body">Sampson works with the body's natural processes — not by plugging sweat ducts with aluminum compounds. The category is shifting. Customers are asking for this. We've been delivering it for 14 years.</p>
       </div>
-      <div class="formula__item reveal reveal-delay-3">
-        <div class="formula__item-label">Decision 03</div>
-        <h3 class="formula__item-title">No synthetic fragrance.</h3>
-        <p class="formula__item-body">"Parfum" on an ingredient label can legally contain dozens of undisclosed compounds, including known allergens. Diana knew this. Nothing in Sampson is hidden behind a catch-all term.</p>
+      <div class="why__item reveal reveal-delay-3">
+        <div class="why__item-label">Point 03</div>
+        <h3 class="why__item-title">Ingredient transparency.</h3>
+        <p class="why__item-body">No "parfum" catch-alls. No undisclosed compounds. Your customers check EWG and Think Dirty. Sampson's label holds up to that scrutiny — making it easy to sell and easy to trust.</p>
       </div>
-      <div class="formula__item reveal reveal-delay-4">
-        <div class="formula__item-label">Decision 04</div>
-        <h3 class="formula__item-title">A formula that survives scrutiny.</h3>
-        <p class="formula__item-body">Your customers check EWG. They use Think Dirty. They've been misled before. Sampson's clean label holds up to that level of investigation — because it was built by someone who checks the same way they do.</p>
+      <div class="why__item reveal reveal-delay-4">
+        <div class="why__item-label">Point 04</div>
+        <h3 class="why__item-title">14 years. Unchanged.</h3>
+        <p class="why__item-body">Not a brand that reformulated when costs rose or complaints came in. The formula that passed in 2010 is the formula on shelf today — a signal of product confidence that experienced natural buyers recognize immediately.</p>
       </div>
     </div>
 
@@ -908,41 +988,75 @@ a { color: inherit; text-decoration: none; }
 
 <div class="leaf-divider"></div>
 
-<!-- ============ SECTION 4 — 14 YEARS ============ -->
-<section class="section section--white" id="heritage">
+<!-- ============ POP-UP DISPLAY ============ -->
+<section class="section section--white" id="display">
   <div class="wrap">
-    <div class="years__grid">
+    <div class="display__grid">
 
-      <div class="years__copy reveal">
-        <div class="eyebrow">The Track Record</div>
-        <h2 class="section-title" style="font-family:var(--serif);font-size:clamp(34px,4vw,56px);line-height:1.1;letter-spacing:-0.01em;margin-bottom:24px;">14 years. <em style="font-style:italic;color:var(--teal);">Same formula.</em></h2>
-        <div class="years__body">
-          <p>Most natural personal care brands reformulate within their first three years — improving efficacy, adjusting for cost, responding to complaints. Sampson hasn't changed a thing since 2010.</p>
-          <p>Not because the brand has been standing still. Because the formula worked the first time, and Diana has never had a reason to change what works. That kind of stability is rare in this category — and it's the reason customers who find Sampson don't look for anything else.</p>
-          <p>Over 20,000 Canadian families. A 4.9-star average across 1,247 verified reviews. A Montreal Gazette feature. Fourteen years of the same answer to the same question.</p>
+      <div class="display__copy reveal">
+        <div class="eyebrow">Retail-Ready</div>
+        <h2 class="display__title">The <em>pop-up display.</em></h2>
+        <div class="display__body">
+          <p>Sampson ships with a branded pop-up display unit — shelf-ready, no assembly required. Sized to hold 12 bottles across the full scent lineup.</p>
+          <p>Designed for end-cap, countertop, or standalone placement. A clean visual block that lets the product line speak for itself.</p>
+        </div>
+
+        <div class="display__specs">
+          <div class="display__spec">
+            <span class="display__spec-num">12</span>
+            <span class="display__spec-label">Units per display</span>
+          </div>
+          <div class="display__spec">
+            <span class="display__spec-num">6</span>
+            <span class="display__spec-label">Scents covered</span>
+          </div>
+          <div class="display__spec">
+            <span class="display__spec-num">0</span>
+            <span class="display__spec-label">Assembly required</span>
+          </div>
+          <div class="display__spec">
+            <span class="display__spec-num">1</span>
+            <span class="display__spec-label">Branded display unit</span>
+          </div>
         </div>
       </div>
 
-      <div class="years__stats reveal reveal-delay-2">
-        <div class="years__stat">
-          <span class="years__stat-num">14</span>
-          <span class="years__stat-label">Years making the same formula in Montréal</span>
-          <span class="years__stat-sub">Since 2010</span>
+      <div class="display__photos reveal reveal-delay-2">
+        <!-- Main display photo — replace src with real image path when available -->
+        <div class="display__photo-main">
+          <!--
+            TO ADD DISPLAY PHOTO:
+            Replace this entire div with:
+            <img src="path/to/display-main.jpg" alt="Sampson pop-up display">
+
+            Or add src to the img tag below and remove the placeholder div.
+          -->
+          <div class="display__photo-placeholder">
+            <div class="display__placeholder-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="3" stroke="#284E4D" stroke-width="1.5"/>
+                <circle cx="8.5" cy="8.5" r="1.5" stroke="#284E4D" stroke-width="1.5"/>
+                <path d="M21 15l-5-5L5 21" stroke="#284E4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="display__placeholder-label">Display — Main Photo</span>
+            <span class="display__placeholder-sub">Full display unit, front-facing</span>
+          </div>
         </div>
-        <div class="years__stat">
-          <span class="years__stat-num">0</span>
-          <span class="years__stat-label">Reformulations since launch</span>
-          <span class="years__stat-sub">Unchanged</span>
-        </div>
-        <div class="years__stat">
-          <span class="years__stat-num">4.9</span>
-          <span class="years__stat-label">Star average · 1,247 verified reviews</span>
-          <span class="years__stat-sub">Customer rating</span>
-        </div>
-        <div class="years__stat">
-          <span class="years__stat-num">20K+</span>
-          <span class="years__stat-label">Canadian families served</span>
-          <span class="years__stat-sub">And growing</span>
+
+        <div class="display__photo-row">
+          <!-- Detail shot 1 -->
+          <div class="display__photo-secondary">
+            <div class="display__photo-placeholder">
+              <span class="display__placeholder-label">Detail Shot</span>
+            </div>
+          </div>
+          <!-- Detail shot 2 -->
+          <div class="display__photo-secondary">
+            <div class="display__photo-placeholder">
+              <span class="display__placeholder-label">Lifestyle Shot</span>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -950,15 +1064,47 @@ a { color: inherit; text-decoration: none; }
   </div>
 </section>
 
-<div class="leaf-divider"></div>
+<!-- ============ SOCIAL PROOF ============ -->
+<div class="proof reveal">
+  <div class="wrap">
+    <div class="proof__inner">
+      <div class="proof__stat">
+        <div class="proof__stars">
+          <span class="proof__star">★</span>
+          <span class="proof__star">★</span>
+          <span class="proof__star">★</span>
+          <span class="proof__star">★</span>
+          <span class="proof__star" style="opacity:0.55;">★</span>
+        </div>
+        <span class="proof__num">4.8</span>
+        <span class="proof__label">Average Rating</span>
+      </div>
+      <div class="proof__divider"></div>
+      <div class="proof__stat">
+        <span class="proof__num">224</span>
+        <span class="proof__label">Verified Reviews</span>
+      </div>
+      <div class="proof__divider"></div>
+      <div class="proof__stat">
+        <span class="proof__num">2010</span>
+        <span class="proof__label">Made in Montréal Since</span>
+      </div>
+      <div class="proof__divider"></div>
+      <div class="proof__stat">
+        <span class="proof__num">0</span>
+        <span class="proof__label">Formula Changes</span>
+      </div>
+    </div>
+  </div>
+</div>
 
-<!-- ============ SECTION 5 — CTA ============ -->
+<!-- ============ CTA ============ -->
 <section class="section section--cream">
   <div class="wrap">
     <div class="cta-section reveal">
       <div class="eyebrow" style="justify-content:center;">Next Step</div>
       <h2 class="cta-section__title">Try it <em>before you decide.</em></h2>
-      <p class="cta-section__body">We'll send a sample kit with our top scents. One conversation — no obligation.</p>
+      <p class="cta-section__body">We'll send a sample kit with the full scent lineup. One conversation, no commitment required.</p>
       <a href="mailto:info@sampsonecoshop.com?subject=Retail%20Inquiry%20—%20Sampson%20Natural%20Deodorant%20Spray" class="cta-teal">
         Request a Sample Kit
         <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
@@ -997,7 +1143,7 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.1, rootMargin: '0px 0px -36px 0px' });
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-// Navbar hide/show
+// Navbar hide/show on scroll
 let lastY = 0;
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
